@@ -14,5 +14,5 @@ Please follow the steps below to get up and running with your
 
 
 # Known limitations
-* Only one stack per subscription: as of now, our Tailscale configuration relies on hardcoded private static IP addresses for the mgmt-vm, app-vm, and ops-c2-vm servers. 
+* Only one stack per subscription: as of now, our Tailscale configuration relies on hardcoded private static IP addresses for the `mgmt-vm`, `app-vm`, and `ops-c2-vm` servers. 
 * Adding new containers: you must unzip the relevant files in the terraform/container_files folder 
