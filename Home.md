@@ -2,8 +2,8 @@
 Please follow the steps below to get up and running with your 
 
 # Prerequisites
-* Install Terraform
-* Install Azure CLI 
+* Install [Terraform](https://developer.hashicorp.com/terraform/install)
+* Install [Azure CLI](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli) 
 
 # Deploying buckfiddy
 ## Getting started
